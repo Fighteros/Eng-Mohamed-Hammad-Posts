@@ -6,6 +6,23 @@
 ![Last Commit](https://img.shields.io/github/last-commit/fighteros/Eng-Mohamed-Hammad-Posts)
 ![Contributors](https://img.shields.io/github/contributors/fighteros/Eng-Mohamed-Hammad-Posts)
 
+A collection of Eng. Mohamed Hammad's posts on software engineering, grouped by topic, with links to the original posts.
+
+## Contents
+
+- [Eng. Hammad Career Shift](#eng-hammad-career-shift)
+- [Software Tester](#software-tester)
+- [AI](#ai)
+- [.Net](#net)
+- [LINQ](#linq)
+- [Science & Technology](#science--technology)
+- [Attention](#attention)
+- [Algorithms](#algorithms)
+- [Keep learning](#keep-learning)
+- [Messaging Patterns for .Net Developers](#messaging-patterns-for-net-developers)
+- [Database Posts](#database-posts)
+- [FP](#fp)
+
 ## Eng. Hammad Career Shift
 
 1- [Post 1](https://www.facebook.com/mohamed.hamedhammad/posts/5334372769968563)
